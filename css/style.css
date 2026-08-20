@@ -175,6 +175,11 @@ body {
   padding-left: 0;
 }
 
+.production-image {
+  width: 352px;
+  height: 348px;
+}
+
 .name-item {
   font-family: var(--third-family);
   font-weight: 400;
@@ -441,12 +446,14 @@ body {
   width: 100%;
   max-width: 1125px;
   display: flex;
+  flex-direction: column;
   align-items:center;
   justify-content: space-between;
   margin-bottom: 48px;
 }
 
 .navbar-footer {
+  list-style: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -454,4 +461,213 @@ body {
   margin-left: 0;
   margin-right: 0;
   padding: 0;
+}
+.page-text-white-mobile{
+  display: none;
+}
+
+@media (max-width: 600px) {
+
+  .header {
+    height: 700px;
+    position: relative;
+  }
+
+  .navbar-logo {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .header > .container {
+    position: absolute;
+    top: 170px;
+    left: 20px;
+    right: 20px;
+    width: auto;
+  }
+
+  .button {
+    width: 221px;
+    height: 54px;
+  }
+
+  .title {
+    margin: 0 0 30px;
+    font-size: 40px;
+    line-height: 110%;
+  }
+
+  .navbar-phone {
+    position: absolute;
+    bottom: 35px;
+    left: 20px;
+  }
+
+  .navbar-mail {
+    position: absolute;
+    bottom: 35px;
+    right: 20px;
+    text-align: right;
+  }
+
+  .navbar {
+    padding: 0;
+    margin: 0;
+    max-width: none;
+  }
+
+  .production-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-column-gap: 30px;
+  grid-row-gap: 38px;
+  list-style: none;
+  margin-bottom: 108px;
+  padding-left: 31px;
+  }
+
+  .production-image {
+  width: 251px;
+  height: 248px;
+  }
+  .video-img {
+    max-width: 540px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 15px;
+  }
+  .page-title{
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 110%;
+    text-align: center;
+    color: #191919;
+    max-width: 570px;
+  }
+  .page-text {
+    max-width: 540px;
+  }
+  .manufacture-list, .ways-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 58px;
+  }
+
+  .manufacture-item, .ways-item{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    max-width: 351px;
+  }
+  .promo-title {
+    max-width: 462px;
+  }
+  .promo-text{
+    max-width: 540px;
+  }
+  .container-promo {
+    max-width: 540px;
+    height: 270px;
+    background-size: 50% 100%, 50% 100%;
+  }
+  .info {
+    padding-top: 18px;
+  }
+  .page-title-white{
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 46px;
+    line-height: 110%;
+    text-align: center;
+    color: #fff;
+  }
+  .page-text-white{
+    display: none;
+  }
+  .page-text-white-mobile {
+    display: inline;
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: #fff;
+  }
+
+  .schema-list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 33px;
+    margin: 0;
+    padding: 0;
+    margin-top: 80px;
+  }
+  .schema-item-text{
+    max-width: 252px;
+  }
+  .icon-wrapper{
+  margin-top: 0;
+  }
+  .page-title-ours {
+    max-width: 539px;
+  }
+  .ours-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  list-style: none;
+  margin-bottom: 108px;
+  padding-left: 0;
+  margin-top: 80px;
+  }
+  .ours-image {
+    width: 251px;
+    height: 251px;
+  }
+
+  .container-store{
+    max-width: 540px;
+  }
+  .store-info-wrapper{
+    max-width: 540px;
+    display: flex;
+    flex-direction: column;
+  }
+  .ours-list li:last-child{
+    display: none;
+  }
+
+  .nav-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 30px;
+    gap: 20px;
+  }
+
+  .navbar-footer {
+    display: contents;
+  }
+
+  .navbar-footer li:nth-child(2) {
+    order: 1;
+  }
+
+  .navbar-footer li:nth-child(1) {
+    order: 3;
+  }
+
+  .navbar-footer li:nth-child(3) {
+    order: 4;
+  }
+
+  .footer .button {
+    order: 2;
+  }
 }
